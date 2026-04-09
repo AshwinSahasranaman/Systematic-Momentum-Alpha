@@ -9,9 +9,9 @@ The strategy identifies stocks exhibiting the highest 12-1 month momentum within
 ## Performance Analysis
 The strategy was backtested from 2019-01-01 to 2026-01-01. By diversifying the sources of momentum across sectors, the framework achieves a superior Annual Return and Sharpe Ratio compared to an equal-weighted baseline.
 
-| Metric | Baseline | Sector-Neutral Strategy | Improvement |
+| Metric | Baseline | Sector-Neutral Strategy | Relative Change |
 | :--- | :--- | :--- | :--- |
-| **Annual Return** | 26.38% | **33.35%** | **+26.42%** |
+| **Annual Return** | 26.38% | **33.35%** | **+6.97%** absolute |
 | **Annual Vol** | 22.59% | 25.01% | +9.50% |
 | **Sharpe Ratio** | 1.15 | **1.33** | **+15.65%** |
 | **Max Drawdown** | -32.08% | -34.36% | -7.10% |
